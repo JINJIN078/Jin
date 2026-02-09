@@ -1,0 +1,7 @@
+{
+  "name": "JIN MEDIA MUSIC",
+  "description": "A high-performance, secure music streaming platform with a sleek dark aesthetic, featuring Google-style authentication and advanced audio playback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
